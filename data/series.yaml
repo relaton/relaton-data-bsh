@@ -1,0 +1,43 @@
+# BSH-Nr. series inventory — the nautical publications of the BSH.
+# Harvested from the bsh.de publication search, taxonomy
+# nautik_und_schifffahrt (listing URL in each entry's source field).
+# fetched: 2026-12-13
+# verified: yes for entries with a source_url; the remaining entries are
+# recorded from the Berichtigungsservice-Bücher listing of 2026-12-10 and
+# still need their catalogue pages confirmed.
+series:
+  - bsh_nr: 20061
+    title: "Nordsee-Handbuch, südöstlicher Teil"
+    scope: "Lister Tief bis Ems"
+    source_url: "https://www.bsh.de/DE/PUBLIKATIONEN/_Anlagen/Downloads/Nautik_und_Schifffahrt/Seehandbuecher_regional/20061-Nordsee-Handbuch.html"
+    verified: true
+  - bsh_nr: 20031
+    title: "Ostsee-Handbuch, südwestlicher Teil"
+    scope: "Flensburg bis S-Schweden und Szczecin"
+    source_url: "https://www.bsh.de/DE/PUBLIKATIONEN/_Anlagen/Downloads/Nautik_und_Schifffahrt/Seehandbuecher_regional/20031-Ostsee-Handbuch.html"
+    verified: true
+  - bsh_nr: 20001
+    title: "Handbuch für Brücke und Kartenhaus"
+    taxonomy: "nautik_und_schifffahrt/Seehandbuecher_ueberregional"
+    verified: false
+  - bsh_nr: 20005
+    title: "SeeSchStrO — Seeschifffahrtsstraßen-Ordnung"
+    verified: false
+  - bsh_nr: 5000
+    title: "Handbuch Nautischer Funkdienst"
+    verified: false
+  - bsh_nr: 4001
+    title: "Leuchtfeuerverzeichnis (Teil A?)"
+    verified: false
+  - bsh_nr: 4003
+    title: "Leuchtfeuerverzeichnis (Teil B?)"
+    verified: false
+  - bsh_nr: 2155
+    title: "VTS-Guide Germany"
+    verified: false
+  - bsh_nr: 2011
+    title: "Winterbetonnung"
+    verified: false
+  - bsh_nr: 2010
+    title: "German Bight aliases (verify exact title)"
+    verified: false
