@@ -9,16 +9,16 @@ title:
     content: "Funkdienst für die Klein- und Sportschifffahrt"
 edition: "13"
 docidentifier:
-  - id: "BSH 2155"
+  - content: "BSH 2155"
     type: BSH
     primary: true
-  - id: "978-3-96490-351-8"
+  - content: "978-3-96490-351-8"
     type: ISBN
-  - id: "2195-1632"
+  - content: "2195-1632"
     type: ISSN
 date:
   - type: published
-    on: "2025-01-16"   # catalogue issue date of the current listing entry
+    at: "2025-01-16"   # catalogue issue date of the current listing entry
     note: "13. Auflage, Erscheinungsjahr 2024"
 ext:
   format: "Gebundene Ausgabe - 115 Seiten - DIN A4"

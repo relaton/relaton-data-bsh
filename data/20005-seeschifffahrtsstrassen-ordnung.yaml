@@ -12,14 +12,14 @@ title:
     content: "mit den Bekanntmachungen der Generaldirektion Wasserstraßen und Schifffahrt, Außenstellen Nordwest und Nord"
     type: subtitle
 docidentifier:
-  - id: "BSH 20005"
+  - content: "BSH 20005"
     type: BSH
     primary: true
-  - id: "978-3-96490-356-3"
+  - content: "978-3-96490-356-3"
     type: ISBN
 date:
   - type: published
-    on: "2025-10-24"   # catalogue issue date of the current listing entry
+    at: "2025-10-24"   # catalogue issue date of the current listing entry
     note: "Erscheinungsjahr 2025"
 ext:
   format: "Ringbuch - 159 Seiten - DIN A4"

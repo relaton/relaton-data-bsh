@@ -8,14 +8,14 @@ title:
   - language: de
     content: "Leuchtfeuerverzeichnis Südwestliche Ostsee"
 docidentifier:
-  - id: "BSH 4001"
+  - content: "BSH 4001"
     type: BSH
     primary: true
-  - id: "978-3-96490-375-4"
+  - content: "978-3-96490-375-4"
     type: ISBN
 date:
   - type: published
-    on: "2026-03-27"   # catalogue issue date of the current listing entry
+    at: "2026-03-27"   # catalogue issue date of the current listing entry
     note: "Erscheinungsjahr 2026"
 ext:
   format: "Ringbuch - 106 Seiten - DIN A4"

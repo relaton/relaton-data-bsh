@@ -10,10 +10,10 @@ title:
     content: "Winterbetonnung der deutschen Küstengewässer"
 edition: "2026/2027"
 docidentifier:
-  - id: "BSH 2010"
+  - content: "BSH 2010"
     type: BSH
     primary: true
-  - id: "0945-9324"
+  - content: "0945-9324"
     type: ISSN
 date:
   - type: published
