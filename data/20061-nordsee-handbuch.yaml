@@ -12,16 +12,16 @@ title:
     type: subtitle
 edition: "9"
 docidentifier:
-  - id: "BSH 20061"
+  - content: "BSH 20061"
     type: BSH
     primary: true
-  - id: "978-3-96490-378-5"
+  - content: "978-3-96490-378-5"
     type: ISBN
-  - id: "2190-037X"
+  - content: "2190-037X"
     type: ISSN
 date:
   - type: published
-    on: "2026-09-04"   # catalogue issue date of the current listing entry
+    at: "2026-09-04"   # catalogue issue date of the current listing entry
     note: "9. Auflage, Erscheinungsjahr 2026"
 ext:
   format: "Ringbuch - 400 Seiten - DIN A4"

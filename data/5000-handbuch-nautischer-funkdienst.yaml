@@ -9,16 +9,16 @@ title:
     content: "Handbuch Nautischer Funkdienst"
 edition: "18"
 docidentifier:
-  - id: "BSH 5000"
+  - content: "BSH 5000"
     type: BSH
     primary: true
-  - id: "978-3-96490-355-6"
+  - content: "978-3-96490-355-6"
     type: ISBN
-  - id: "1869-9928"
+  - content: "1869-9928"
     type: ISSN
 date:
   - type: published
-    on: "2025-03-07"   # catalogue issue date of the current listing entry
+    at: "2025-03-07"   # catalogue issue date of the current listing entry
     note: "18. Auflage, Erscheinungsjahr 2025"
 ext:
   format: "Ringbuchordner – 133 Seiten – DIN A4"

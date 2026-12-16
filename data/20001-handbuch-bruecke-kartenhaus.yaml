@@ -9,16 +9,16 @@ title:
     content: "Handbuch für Brücke und Kartenhaus"
 edition: "19"
 docidentifier:
-  - id: "BSH 20001"
+  - content: "BSH 20001"
     type: BSH
     primary: true
-  - id: "978-3-96490-377-8"
+  - content: "978-3-96490-377-8"
     type: ISBN
-  - id: "1869-9936"
+  - content: "1869-9936"
     type: ISSN
 date:
   - type: published
-    on: "2026-11-13"   # catalogue issue date of the current listing entry
+    at: "2026-11-13"   # catalogue issue date of the current listing entry
     note: "19. Auflage, Erscheinungsjahr 2026"
 ext:
   format: "Ringbuch - 250 Seiten - DIN A4"
