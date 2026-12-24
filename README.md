@@ -4,7 +4,7 @@ Relaton dataset of the nautical publications of the Bundesamt für
 Seeschifffahrt und Hydrographie (BSH), harvested from the public
 bsh.de catalogue.
 
-**Private repository — client data.** The records are grounded in public
+The records are grounded in public
 bsh.de pages; each record cites its source URL and fetch date. Scraping
 guardrails: public pages only, robots.txt/ToS respected, rate-limited;
 copyright of the source pages stays with the BSH.
