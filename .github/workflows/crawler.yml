@@ -1,0 +1,18 @@
+name: Crawler
+
+# Hand-owned: relaton-data-bsh has no Cimas crawler mapping (the BSH records
+# are hand-curated under data/ and the repository has no crawler.rb). The
+# crawl is the relaton-fetch index build: `bundle exec relaton-fetch bsh`
+# runs while the Gemfile names relaton-fetch; the adapter (Adapters::Bsh) is
+# index-only and writes nothing under data/. Keep `name: Crawler`: deploy.yml's
+# workflow_run trigger matches on it.
+on:
+  schedule:
+  - cron: '37 14 * * *'
+  workflow_dispatch:
+
+jobs:
+  crawl:
+    permissions:
+      contents: write
+    uses: relaton/support/.github/workflows/crawler.yml@main
