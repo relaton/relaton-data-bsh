@@ -7,7 +7,8 @@ bsh_nr: "2155"
 title:
   - language: de
     content: "Funkdienst für die Klein- und Sportschifffahrt"
-edition: "13"
+edition:
+  content: "13"
 docidentifier:
   - content: "BSH 2155"
     type: BSH

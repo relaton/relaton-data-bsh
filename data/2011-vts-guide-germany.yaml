@@ -10,7 +10,8 @@ title:
   - language: en
     content: "Vessel Traffic Services (VTS) Guide Germany"
     type: subtitle
-edition: "16"
+edition:
+  content: "16"
 docidentifier:
   - content: "BSH 2011"
     type: BSH

@@ -8,7 +8,8 @@ bsh_nr: "2010"
 title:
   - language: de
     content: "Winterbetonnung der deutschen Küstengewässer"
-edition: "2026/2027"
+edition:
+  content: "2026/2027"
 docidentifier:
   - content: "BSH 2010"
     type: BSH

@@ -10,7 +10,8 @@ title:
   - language: de
     content: "Lister Tief bis Ems"
     type: subtitle
-edition: "9"
+edition:
+  content: "9"
 docidentifier:
   - content: "BSH 20061"
     type: BSH
