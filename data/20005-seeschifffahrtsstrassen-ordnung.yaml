@@ -22,6 +22,9 @@ date:
     at: "2025-10-24"   # catalogue issue date of the current listing entry
     note: "Erscheinungsjahr 2025"
 ext:
+  doctype:
+    content: regulation
+  flavor: bsh
   format: "Ringbuch - 159 Seiten - DIN A4"
   price: "34,00 EUR"
 provenance:

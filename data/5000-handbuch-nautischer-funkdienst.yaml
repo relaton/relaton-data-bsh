@@ -21,6 +21,9 @@ date:
     at: "2025-03-07"   # catalogue issue date of the current listing entry
     note: "18. Auflage, Erscheinungsjahr 2025"
 ext:
+  doctype:
+    content: handbook
+  flavor: bsh
   format: "Ringbuchordner – 133 Seiten – DIN A4"
   price: "50,00 EUR"
 provenance:

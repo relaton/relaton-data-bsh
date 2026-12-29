@@ -24,6 +24,9 @@ date:
     at: "2026-09-04"   # catalogue issue date of the current listing entry
     note: "16. Edition, Year 2026"
 ext:
+  doctype:
+    content: guide
+  flavor: bsh
   format: "ring binder - 144 pages - DIN A4"
   price: "60,00 EUR"
   note: "Amended to Nachrichten für Seefahrer Weekly Edition 30, dated 24 July 2026"

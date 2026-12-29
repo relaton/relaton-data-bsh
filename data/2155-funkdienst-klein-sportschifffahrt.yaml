@@ -21,6 +21,9 @@ date:
     at: "2025-01-16"   # catalogue issue date of the current listing entry
     note: "13. Auflage, Erscheinungsjahr 2024"
 ext:
+  doctype:
+    content: handbook
+  flavor: bsh
   format: "Gebundene Ausgabe - 115 Seiten - DIN A4"
   price: "34,00 EUR"
 provenance:

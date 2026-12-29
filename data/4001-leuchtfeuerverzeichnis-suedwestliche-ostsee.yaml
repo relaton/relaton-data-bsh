@@ -18,6 +18,9 @@ date:
     at: "2026-03-27"   # catalogue issue date of the current listing entry
     note: "Erscheinungsjahr 2026"
 ext:
+  doctype:
+    content: list-of-lights
+  flavor: bsh
   format: "Ringbuch - 106 Seiten - DIN A4"
   price: "67,00 EUR"
 provenance:
