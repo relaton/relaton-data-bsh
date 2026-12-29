@@ -21,6 +21,9 @@ date:
     at: "2026-11-13"   # catalogue issue date of the current listing entry
     note: "19. Auflage, Erscheinungsjahr 2026"
 ext:
+  doctype:
+    content: handbook
+  flavor: bsh
   format: "Ringbuch - 250 Seiten - DIN A4"
   price: "60,00 EUR"
 provenance:

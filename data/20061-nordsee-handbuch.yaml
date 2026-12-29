@@ -24,6 +24,9 @@ date:
     at: "2026-09-04"   # catalogue issue date of the current listing entry
     note: "9. Auflage, Erscheinungsjahr 2026"
 ext:
+  doctype:
+    content: handbook
+  flavor: bsh
   format: "Ringbuch - 400 Seiten - DIN A4"
   price: "60,00 EUR"
   completed_with: '"Nachrichten für Seefahrer" No. 28 of 10 July 2026'

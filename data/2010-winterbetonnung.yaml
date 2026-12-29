@@ -19,6 +19,9 @@ date:
   - type: published
     note: "2026/2027; Abgeschlossen mit „Nachrichten für Seefahrer“ 47/2026 vom 20. November 2026"
 ext:
+  doctype:
+    content: publication
+  flavor: bsh
   format: "PDF"
   note: "Laufend aktuelle Ausgabe"
 provenance:
