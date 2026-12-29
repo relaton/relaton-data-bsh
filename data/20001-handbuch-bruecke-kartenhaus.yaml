@@ -7,7 +7,8 @@ bsh_nr: "20001"
 title:
   - language: de
     content: "Handbuch für Brücke und Kartenhaus"
-edition: "19"
+edition:
+  content: "19"
 docidentifier:
   - content: "BSH 20001"
     type: BSH
