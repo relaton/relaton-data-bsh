@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-bsh",
   "workflow": "Crawler",
-  "run_id": "53037674299",
+  "run_id": "53202216543",
   "run_attempt": "1",
-  "source_revision": "f3ad671af9b3b83dff5fb912feb6d5044cd40703",
+  "source_revision": "1604d44ca8075332afb668abc0f4da953065444c",
   "crawler": "bundle exec relaton-fetch bsh",
-  "crawled_at": "2026-12-31T21:02:43Z"
+  "crawled_at": "2027-01-01T21:36:47Z"
 }
